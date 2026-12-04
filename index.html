@@ -3,13 +3,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mi proyecto</title>
+  <title>Asistencia del día</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Mi proyecto ya está en internet</h1>
-  <p id="mensaje">Todavía no apretaste el botón.</p>
-  <button id="boton">Apretame</button>
+  <h1>Asistencia del día</h1>
+  <p id="fecha" class="fecha"></p>
+
+  <ul id="lista" class="lista"></ul>
+
+  <div class="resumen">
+    <p>Presentes: <strong id="presentes">0</strong></p>
+    <p>Ausentes: <strong id="ausentes">0</strong></p>
+    <p>Justificados: <strong id="justificados">0</strong></p>
+    <p>Sin marcar: <strong id="sinmarcar">0</strong></p>
+    <p>Asistencia: <strong id="porcentaje">sin datos</strong></p>
+  </div>
+
+  <button id="reiniciar" class="reiniciar">Reiniciar</button>
+
   <script src="app.js"></script>
 </body>
 </html>
